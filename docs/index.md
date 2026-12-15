@@ -1,54 +1,18 @@
----
-hide:
-  - navigation
----
+# Full-Stack .NET — learning roadmap
 
-# Backend .NET — from scratch to a strong junior
+My study notes, exercises and progress towards a full-stack .NET developer profile with backend specialization and strong database, cloud and DevOps skills.
 
-This is my personal course for becoming a **backend C#/.NET developer** who can handle junior interviews (and roles asking for 1–2 years of experience) at international companies — ideally in Vienna, or fully remote.
+**Current focus (2026-12-15): C# and programming foundations — not started.**
 
-It's built **one lesson at a time**: there is a clear goal, but the next lesson is chosen after seeing how the previous one went.
+[Start here: current C# focus](csharp-fundamentals/index.md)
 
-<div class="grid cards" markdown>
+[Study method](how-it-works.md) · [Coverage reference](course-map.md) · [Detailed progress on GitHub](https://github.com/ela-rami/dotnet-roadmap/blob/main/PROGRESS.md)
 
--   :material-book-open-variant: **Start here**
+## Direction (not a fixed course plan)
+1. Backend foundations: C#, OOP, algorithms, Git, HTTP, ASP.NET Core, EF Core, testing and application security.
+2. SQL Server and database engineering (can be studied alongside backend).
+3. Frontend: HTML, CSS, JavaScript, TypeScript and one framework.
+4. Cloud and DevOps: Linux, networking, containers, CI/CD, deployment, monitoring and infrastructure.
+5. Optional adjacent specialization: Data Engineering and other skills selected based on career opportunities.
 
-    ---
-
-    How lessons, exercises and quizzes work, and the rules I follow.
-
-    [:octicons-arrow-right-24: How this course works](how-it-works.md)
-
--   :material-map-outline: **Course map**
-
-    ---
-
-    Everything the course will cover by the end, and what's done so far.
-
-    [:octicons-arrow-right-24: Course map](course-map.md)
-
--   :material-language-csharp: **Latest lesson**
-
-    ---
-
-    1.1 — How a C# program runs: .NET, the CLR and the `dotnet` CLI.
-
-    [:octicons-arrow-right-24: Go to lesson](csharp-fundamentals/01-how-a-csharp-program-runs.md)
-
-</div>
-
-## Where I am
-
-| Section | Status |
-| --- | --- |
-| 1 · C# Fundamentals | :material-progress-clock: in progress — lesson 1.1 |
-| 2 · Object-Oriented Programming | not started |
-| 3 · Intermediate C# | not started |
-| 4 · SQL Server | not started |
-| 5 · LINQ | not started |
-| 6 · Git & GitHub | not started |
-| 7 · HTTP & REST | not started |
-| 8 · ASP.NET Core Web API | not started |
-| 9 · Entity Framework Core | not started |
-
-Sections 1–9 are the **interview-ready threshold**. After that: testing, design, security, Docker, CI/CD & Azure, Agile, and a portfolio project. Algorithms & LeetCode run in parallel.
+Only the first focus is scheduled now. Courses and exams are chosen as each checkpoint approaches. Previous material is preserved as reference, not counted as current progress.
