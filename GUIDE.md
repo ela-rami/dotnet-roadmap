@@ -6,6 +6,9 @@
 4. A fine blocco: quiz e assignment realistico senza aiuto. Stato: non iniziato / studiato / verificato. Segnare completato solo con prova concreta.
 5. Salvare appunti, link, esercizi, errori, esito, data e prossimo passo preciso. Aggiornare PROGRESS.md e checklist. In docs/ preferire appunti tecnici concisi in inglese, non lezioni inventate in anticipo. Aggiornare mkdocs.yml quando si aggiungono pagine; verificare build quando possibile. Commit/push al termine della sessione quando autorizzato; non dichiarare un esito non verificato.
 
+## Regola di priorità
+Prima della soglia backend, dare priorità a C#, OOP, HTTP/API, EF Core, SQL, Git, testing, sicurezza applicativa e una prova autonoma end-to-end. Nessun corso frontend parallelo salvo necessità concreta; LeetCode e inglese possono restare attività secondarie. A ogni checkpoint verificare quali ruoli sono ora realisticamente accessibili e quale competenza successiva offre il miglior beneficio marginale. Non attendere il traguardo full-stack per candidarsi.
+
 ## Certificazioni e mercato
 Scegliere corsi ed esami solo per la fase corrente. Controllare syllabus ufficiali, costi, stato attivo, prerequisiti e valore rispetto alle offerte. Un progetto o prova pratica può valere più di un attestato. Rivalutare direzione e mercato ai checkpoint, non pianificare dettagliatamente tutto oggi.
 
