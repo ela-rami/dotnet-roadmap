@@ -1,5 +1,5 @@
-site_name: Backend .NET — My Course
-site_description: A from-scratch backend C#/.NET course, built lesson by lesson.
+site_name: Full-Stack .NET — Learning Roadmap
+site_description: Study notes and checkpoints for full-stack .NET, databases, cloud and DevOps.
 site_url: https://ela-rami.github.io/dotnet-roadmap/
 repo_url: https://github.com/ela-rami/dotnet-roadmap
 repo_name: ela-rami/dotnet-roadmap
@@ -72,8 +72,8 @@ markdown_extensions:
 
 nav:
   - Home: index.md
-  - How this course works: how-it-works.md
-  - Course map: course-map.md
+  - Study method: how-it-works.md
+  - Coverage reference: course-map.md
   - "1 · C# Fundamentals":
       - csharp-fundamentals/index.md
-      - "1.1 How a C# program runs": csharp-fundamentals/01-how-a-csharp-program-runs.md
+      - "Historical reference — How a C# program runs": csharp-fundamentals/01-how-a-csharp-program-runs.md
