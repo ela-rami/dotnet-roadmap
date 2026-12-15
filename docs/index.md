@@ -11,8 +11,11 @@ My study notes, exercises and progress towards a full-stack .NET developer profi
 ## Direction (not a fixed course plan)
 1. Backend foundations: C#, OOP, algorithms, Git, HTTP, ASP.NET Core, EF Core, testing and application security.
 2. SQL Server and database engineering (can be studied alongside backend).
-3. Frontend: HTML, CSS, JavaScript, TypeScript and one framework.
-4. Cloud and DevOps: Linux, networking, containers, CI/CD, deployment, monitoring and infrastructure.
-5. Optional adjacent specialization: Data Engineering and other skills selected based on career opportunities.
+3. Deployment foundations: containers, CI/CD and practical delivery of the backend.
+4. Frontend: HTML, CSS, JavaScript, TypeScript and one framework, after demonstrating backend autonomy.
+5. Cloud and DevOps: Linux, networking, cloud services, monitoring and infrastructure.
+6. Optional adjacent specialization: Data Engineering and other skills selected based on career opportunities.
+
+Backend first: each checkpoint should improve employability independently. Do not dilute the initial backend focus with a parallel frontend curriculum; apply to suitable jobs as skills are verified. The order can change when there is concrete market evidence.
 
 Only the first focus is scheduled now. Courses and exams are chosen as each checkpoint approaches. Previous material is preserved as reference, not counted as current progress.
