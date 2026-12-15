@@ -1,43 +1,27 @@
-# Self-learn — Backend .NET
+# Full-Stack .NET — professional learning roadmap
 
-Il mio percorso per diventare un **backend developer .NET/C# junior** candidabile sul mercato internazionale (inglese), con l'obiettivo di lavorare a Vienna o da remoto.
+Registro di studio, appunti, esercizi e checkpoint. Obiettivo: **Full-Stack .NET Developer con specializzazione backend e forti competenze in Database Engineering, Cloud e DevOps**.
 
-È un corso da zero, costruito una lezione alla volta. Le lezioni (in inglese) sono un sito: **https://ela-rami.github.io/dotnet-roadmap/**
+## Start here
+- [PROGRESS.md](PROGRESS.md) — stato e prossimo passo esatto.
+- [AGENTS.md](AGENTS.md) — istruzioni per ogni tutor AI.
+- [CONTEXT.md](CONTEXT.md) — background e obiettivo.
+- [GUIDE.md](GUIDE.md) — metodo operativo.
+- [Focus attuale: C#](docs/csharp-fundamentals/index.md) — corso e checklist.
+- [Course map](docs/course-map.md) — mappa di copertura, non scaletta vincolante.
+- [REQUIREMENTS.md](REQUIREMENTS.md) — rilevazione di mercato storica, da rivalutare ai checkpoint.
 
-## Da dove partire
+Sito degli appunti: https://ela-rami.github.io/dotnet-roadmap/
 
-Se stai riprendendo il percorso (io, una persona o un'AI senza contesto):
+## Reset 2026-12-15
+Si riparte da zero nel nuovo ciclo, non nelle competenze reali. Corsi esistenti come fonte principale, AI come tutor. Nessun corso del nuovo ciclo completato.
+Il materiale precedente resta consultabile, non è il programma attivo. [Snapshot originale](https://github.com/ela-rami/dotnet-roadmap/tree/archive/pre-reset-2026-12-15).
 
-1. **[CONTEXT.md](CONTEXT.md)** — chi sono, obiettivo, metodo e regole
-2. **[GUIDE.md](GUIDE.md)** — come guidarmi: scegliere la lezione successiva, scriverla, aggiornare il repo
-3. **[PROGRESS.md](PROGRESS.md)** — dove sono e punto esatto da cui riprendere
-4. **[docs/course-map.md](docs/course-map.md)** — cosa il corso deve coprire e cosa è già coperto
-5. **[REQUIREMENTS.md](REQUIREMENTS.md)** — cosa chiedono gli annunci e il mio livello su ogni voce
+## Organizzazione
+- `docs/`: appunti, fonti, checklist, riepiloghi.
+- `exercises/`: codice scritto autonomamente.
+- `leetcode/`: algoritmi in parallelo dopo il ripasso delle collezioni.
+- `archive/` e `localquest/`: materiale storico.
+- `PROGRESS.md`: fonte di verità per la prossima sessione.
 
-Per iniziare una nuova chat basta passare il link del repo e chiedere: *"Leggi CLAUDE.md e andiamo avanti"*.
-
-## Struttura
-
-```
-dotnet-roadmap/
-├── README.md          → questa pagina
-├── CLAUDE.md          → punto di ingresso per un'AI
-├── CONTEXT.md         → obiettivo, metodo, regole
-├── GUIDE.md           → come guidarmi sessione per sessione
-├── PROGRESS.md        → dove sono, log
-├── REQUIREMENTS.md    → requisiti degli annunci e mio livello
-├── mkdocs.yml         → configurazione del sito
-├── docs/              → le lezioni (il sito): una cartella per sezione
-├── exercises/         → le mie soluzioni agli esercizi
-├── leetcode/          → algoritmi e LeetCode in C#
-├── archive/           → materiale dei metodi precedenti (esame d'ingresso di novembre)
-└── localquest/        → roadmap PDF precedenti, SideQuest
-```
-
-Il sito si pubblica da solo a ogni push su `main` (GitHub Actions → branch `gh-pages` → GitHub Pages). Per vederlo in locale: `pip install -r requirements.txt` e `mkdocs serve`.
-
-## Come si aggiorna
-
-- A ogni lezione: la pagina in `docs/`, i miei esercizi in `exercises/`, stato e punto esatto in [PROGRESS.md](PROGRESS.md), argomenti spuntati in [docs/course-map.md](docs/course-map.md).
-- A ogni sezione chiusa: il livello aggiornato in [REQUIREMENTS.md](REQUIREMENTS.md).
-- Ogni 6–8 settimane: revisione dei requisiti in base agli annunci reali.
+In una nuova chat: «Leggi AGENTS.md e PROGRESS.md nella mia repo dotnet-roadmap e guidami dal prossimo passo».
