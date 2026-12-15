@@ -1,11 +1,11 @@
 # Course map
 
-Everything the course must cover by the end. It is a **coverage map, not an order**: lessons are chosen one at a time, and a box gets ticked when a lesson has covered the topic *and* I've done the exercises.
+Backend coverage reference from the previous roadmap, retained as a checklist. It is not a fixed sequence or a complete full-stack syllabus. New-cycle progress starts at zero; a box is checked only after demonstrated mastery. Current focus and next action are recorded separately.
 
-:material-check-circle: Sections 1–9 = **interview-ready threshold** for junior backend .NET roles.
+:material-check-circle: First backend checkpoint also requires testing, design, application security and a practical project; the precise threshold is reviewed when approaching it.
 
 ??? info "Skipped on purpose (for now)"
-    Desktop GUIs (WinForms/WPF), Blazor and any frontend, microservices, Kubernetes, Terraform. Frontend will be a separate course after the backend.
+    Desktop GUIs and advanced distributed infrastructure are deferred. Frontend, stronger databases, cloud and DevOps are part of the final goal; choose their detailed courses later.
 
 ## 1 · C# Fundamentals
 
