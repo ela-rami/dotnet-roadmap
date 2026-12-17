@@ -1,8 +1,22 @@
 # Instructions for learning assistants
 
+## Permanent rule: checkpoint and push after every meaningful update
+
+Decision recorded on 2026-12-17. Applies to any assistant (Codex/ChatGPT, Claude, Gemini/Antigravity or others), from a local machine, cloud environment or phone. An authorized task in this repository includes committing and pushing its own changes; do not wait for the learner to remember or request a separate confirmation solely for synchronization.
+
+1. Before starting, read the current remote checkpoint and compare the local branch and working tree with its remote (fetch first; fast-forward only a clean, behind-only copy). Preserve any existing work and respect branch rules.
+2. After every substantive saved update or completed checkpoint, update PROGRESS.md or the applicable notes with the date, evidence, weak areas, outcome, and exact next action. Administrative updates do not count as study progress. Never mark mastery without evidence.
+3. Review the diff, run relevant checks when applicable, stage only the intended files, create a small descriptive commit, and push immediately to the agreed branch (normally origin/main). Do not accumulate changes until the end of the session. Do not commit credentials, private personal data, employer material or unrelated files; this repository is public.
+4. Verify the commit and checkpoint are present on the remote. When using GitHub directly rather than a local clone, read the fresh version, make a coherent commit without rewriting history, and verify the resulting remote branch. If a PR is required, respect the workflow and identify anything not yet merged.
+5. If synchronization fails because of permissions, network or conflicts, preserve the local commit/work if possible, report exactly what remains unsynced and how to recover it, and do not claim completion. Never force-push, destructively reset or erase someone else's work.
+6. Before closing, check for any remaining authorized uncommitted or unpushed work. A discussion with no new decision or saved update does not require an empty commit.
+
+This is a standing agent instruction, not authorization for unrelated tasks or automatic background jobs, and depends on the agent having actual repository write access.
+
+
 Personal study journal and career roadmap. Final goal: Full-Stack .NET Developer with backend specialization and strong database, cloud and DevOps skills. First checkpoint: autonomous junior backend .NET developer. Adjacent data engineering is optional later.
 Read PROGRESS.md, CONTEXT.md, GUIDE.md, current focus page, then relevant notes/exercises. README.md provides navigation. The old course map is a coverage reference, not a mandatory sequence. Legacy work is historical.
 
 When asked to continue: start from the precise next action; give one manageable task, a reliable source and a mastery check. Use existing courses/video and official docs; AI fills gaps and reviews. The learner writes all exercise code first. Coach in Italian; technical notes and interview practice in English. Don't generate full courses, repeat known content unnecessarily, or decide future certifications prematurely. Verify course/exam details when relevant. Never mark completion based only on course enrollment or elapsed time.
 
-After actual study: record notes, evidence, weak areas, next lesson/section and date. Maintain site navigation for new pages. Do not delete historical work. Commit/push and confirm results when authorized. Never claim an unverified build, push or exam pass. Repo is public: no secrets or employer confidential material. Reset 2026-12-15: new-cycle progress starts at zero; historical diagnostics inform checks but do not count as completion.
+After actual study: record notes, evidence, weak areas, next lesson/section and date. Maintain site navigation for new pages. Do not delete historical work. Follow the permanent commit, push and verification rule above after each checkpoint. Never claim an unverified build, push or exam pass. Repo is public: no secrets or employer confidential material. Reset 2026-12-15: new-cycle progress starts at zero; historical diagnostics inform checks but do not count as completion.

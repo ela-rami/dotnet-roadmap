@@ -1,6 +1,8 @@
 # Progress — fonte di verità
 
-Ultimo aggiornamento: 2026-12-15. Reset: nessuna attività del nuovo ciclo completata.
+Ultimo aggiornamento dello studio: 2026-12-15. Reset: nessuna attività del nuovo ciclo completata.
+
+Nota organizzativa del 17/12/2026: ogni aggiornamento sostanziale o checkpoint deve essere salvato, committato, pushato e verificato subito da qualsiasi agente; vedi [AGENTS.md](AGENTS.md). Nessuno studio aggiuntivo registrato.
 
 ## Stato
 - Obiettivo finale: Full-Stack .NET Developer, specializzazione backend, forti basi database, cloud e DevOps.
