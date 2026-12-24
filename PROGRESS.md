@@ -11,18 +11,30 @@ Nota organizzativa del 17/12/2026: ogni aggiornamento sostanziale o checkpoint d
 - Supporto video: [Microsoft — C# for Beginners](https://learn.microsoft.com/en-us/shows/csharp-101/).
 - Checklist e appunti: [C# Foundations](docs/csharp-fundamentals/index.md).
 
-## Prossimo passo esatto
-Aprire Dometrain, iniziare i primi esercizi introduttivi di C# (Hello World, sintassi e tipi quando disponibili). Usare Microsoft solo per spiegazioni aggiuntive, senza duplicare i corsi. Risolvere gli esercizi autonomamente, poi comunicare al tutor l'ultimo esercizio completato, codice ed eventuali dubbi. Il tutor verifica e decide il prossimo blocco. Nessun altro corso o esame da iniziare ora.
+## Prossimo passo esatto per C#
+Aprire Dometrain, iniziare i primi esercizi introduttivi di C# (Hello World, sintassi e tipi quando disponibili). Usare Microsoft solo per spiegazioni aggiuntive, senza duplicare i corsi. Risolvere gli esercizi autonomamente, poi comunicare al tutor l'ultimo esercizio completato, codice ed eventuali dubbi. Il tutor verifica e decide il prossimo blocco. Nessun altro corso tecnico o esame da iniziare ora.
 
-## Lingue in parallelo
+## Adaptive roadmap
 
-Piano del 24/12/2026. Si attiva su richiesta di una sessione di lingua. Il prossimo passo tecnico resta quello indicato sopra. Nessun livello verificato e nessuna lezione completata.
+Planning update, 2026-12-24. C# and German are the main tracks. English writing runs alongside them. No new lesson or proficiency level has been verified.
 
-### Settimana tipo
+| Track | Current evidence | Next action | Check |
+| --- | --- | --- | --- |
+| C# | Professional experience, current course not started | Open the Dometrain course above. Watch the first lesson and try the first available coding task independently. | Explain what the code does and change one input or value. If the lesson is introductory, report the title and first takeaway. |
+| German | Starting from zero | Start VHS A1 lesson 1. Use Coffee Break German episode 1 for listening. | Greet someone, introduce yourself and ask their name without reading. |
+| English | Self-reported upper B2 to C1. Typed writing still unassessed. | Type a short B2 translation or answer the latest scheduled prompt. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
-- In auto, solo ascolto già avviato prima di partire. All'andata 20–25 minuti di tedesco, al ritorno riascolto nei giorni dispari della settimana lavorativa. Martedì e giovedì 15 minuti di inglese parlato quando si è fermi o a casa. Lasciare libero il resto del tragitto.
-- A casa, 25 minuti di tedesco dal lunedì al venerdì e 5 minuti di scrittura inglese al giorno. Nel weekend 30 minuti di tedesco per recuperare a memoria, parlare e scrivere. Nelle giornate piene basta ripassare una lezione e scrivere una frase.
-- Nelle sessioni vocali una domanda alla volta. Alla fine indicare una correzione utile e far riprovare. Per riprendere da un'altra chat usare l'ultima riga del registro della lingua scelta.
+### Weekly starting budget
+
+- **C# — 5 hours.** Three 60-minute weekday blocks and one two-hour weekend block. Spend at least half the time writing, testing and explaining code. If a topic is familiar, try a short exercise first and skip material already demonstrated.
+- **German — 6 hours.** On five weekdays, 25 minutes of focused VHS study plus 20 minutes of audio and 10 minutes of replay. Split another 85 minutes between weekend speaking, writing and review. Queue audio before driving and leave interactive exercises for when parked. If the audio is too difficult, repeat a familiar clip.
+- **English — 5–10 minutes of typing daily.** Everyday chats and technical learning in English cover informal speaking and listening. No separate video course or mandatory speaking blocks. If a day is missed, resume with one prompt.
+
+### How to resume and adapt
+
+Ask to continue any track. Start with the latest evidence, give one task sized to the available time, and state what would show readiness. After a report, update the relevant row and log the date, lesson or task, takeaway, learner reflection, evidence, remaining gap and next step. Leave missing details open. Keep reflections anonymous and omit private workplace material.
+
+After each attempt, move ahead if the skill transfers to a new example. If it only works with help, try a smaller variation. If a gap recurs, revisit the prerequisite. Record why the plan changed. After two weeks of practice compare the suggested workload with actual time and adjust. Keep the technical checklist in sync. Decide major changes together.
 
 ### Tedesco da zero al B1
 
@@ -36,25 +48,19 @@ Seguire in ordine i corsi VHS a casa. Iniziare con [Coffee Break German, stagion
 
 Ogni settimana scegliere cinque espressioni dalla lezione VHS e usarle in un dialogo nuovo. Verificare anche la comprensione di un audio mai sentito. Queste prove orientano il ripasso e non certificano un livello. Dopo B1 rivalutare il percorso verso il B2 lavorativo.
 
-**Prossimo passo DE** — Prima lezione VHS A1 e primo episodio di Coffee Break German. Provare a salutare, presentarsi e chiedere il nome senza leggere.
+### English writing from B2 toward C1
 
-### Inglese da B2 verso C1
+Alternate Italian-to-English translation with original replies of 40–70 words. Type without dictation or external help. Mix fictional technical work (C#, SQL, MES, releases, incidents) with everyday situations. Ask for extra exercises only when time permits.
 
-Un esercizio originale da cinque minuti per sessione, altri solo su richiesta. Alternare traduzione italiano → inglese e risposta a un messaggio inglese in 40–70 parole. Niente suggerimenti, traduttori o soluzioni prima del tentativo. Usare situazioni inventate, senza dati aziendali.
+Give feedback in English after the attempt. Show a natural revision, separate actual errors from stylistic choices, explain up to two points and ask for one rewrite. After five written attempts check for recurring patterns across both formats. Introduce C1 tasks involving tact, uncertainty and synthesis when ready. An optional register reference is [British Council, An email request](https://learnenglish.britishcouncil.org/free-resources/writing/c1/email-request).
 
-- Lunedì, mercoledì e venerdì — ticket, code review, SQL, integrazione MES/ERP, rilasci e incidenti. Alternare interlocutori tecnici e clienti.
-- Martedì e giovedì — vita quotidiana e opinioni. A voce simulare un aggiornamento di progetto e una conversazione informale.
-- Weekend — riprovare un errore in un contesto diverso e rispondere a un breve messaggio libero.
-- Feedback in italiano con versione corretta in inglese. Valutare significato, grammatica, naturalezza e registro. Distinguere errori e alternative stilistiche. Spiegare al massimo due punti e chiedere una riscrittura mirata.
-- Dopo cinque tentativi rivedere le difficoltà ricorrenti. Se il messaggio è preciso e autonomo in entrambi i formati, introdurre gradualmente compiti C1 con incertezza, diplomazia e sintesi. Non dedurre il livello generale da una frase. Per confrontare il registro formale usare [British Council, An email request](https://learnenglish.britishcouncil.org/free-resources/writing/c1/email-request).
-
-**Prossimo passo EN — EN-01, B2.** Tradurre senza aiuti in inglese per un collega.
+**Optional first translation, B2.** Use this if no scheduled exercise is available.
 
 > Da quando abbiamo aggiornato il sistema, alcuni ordini compaiono due volte nel gestionale. Prima di annullare l'aggiornamento, vorrei verificare se il problema riguarda solo una linea di produzione.
 
 ### Registro lingue
 
-Dopo un tentativo registrare solo una sintesi anonima. Mantenere separati i prossimi passi DE ed EN.
+Keep only anonymous summaries. Record the exercise, takeaway, reflection, evidence, gap and next action for the relevant language.
 
 | Data | Lingua e attività | Evidenza | Punto da ripassare | Prossimo esercizio |
 | --- | --- | --- | --- | --- |
