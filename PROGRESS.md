@@ -24,11 +24,22 @@ Planning update, 2026-12-24. C# and German are the main tracks. English writing 
 | German | Starting from zero | Start VHS A1 lesson 1. Use Coffee Break German episode 1 for listening. | Greet someone, introduce yourself and ask their name without reading. |
 | English | Self-reported upper B2 to C1. Typed writing still unassessed. | Type a short B2 translation or answer the latest scheduled prompt. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
-### Weekly starting budget
+### Weekly targets and actual pace
 
-- **C# — 5 hours.** Three 60-minute weekday blocks and one two-hour weekend block. Spend at least half the time writing, testing and explaining code. If a topic is familiar, try a short exercise first and skip material already demonstrated.
-- **German — 6 hours.** On five weekdays, 25 minutes of focused VHS study plus 20 minutes of audio and 10 minutes of replay. Split another 85 minutes between weekend speaking, writing and review. Queue audio before driving and leave interactive exercises for when parked. If the audio is too difficult, repeat a familiar clip.
-- **English — 5–10 minutes of typing daily.** Everyday chats and technical learning in English cover informal speaking and listening. No separate video course or mandatory speaking blocks. If a day is missed, resume with one prompt.
+Trial targets from 24 December 2026. Start with the next task and fit it into available time. Count only reported sessions.
+
+- **C# — up to 8 hours** in a typical week. Pair short lunchtime lessons with independent coding. Use longer weekend blocks for exercises and projects. Five hours is fine in a busy week.
+- **German — aim for 10 hours**, roughly 5–6 hours of focused study plus 4–5 hours of listening. Six total hours is fine in a busy week. Track listening separately, especially when multitasking.
+- **English — 5–10 minutes of typing daily.** Keep everyday conversation informal. Skip missed prompts without building a backlog.
+
+### Time log
+
+Accept plain-language updates. Record approximate minutes once per activity, including lunch sessions. Use a dash for unknown time. Link to the relevant checkpoint or summarize the outcome. Keep personal schedules, locations and employer details out of the public log.
+
+| Date | Track and task | Focused minutes | Background listening minutes | Independent result or sticking point |
+| --- | --- | --- | --- | --- |
+
+At the first check-in after two weeks, compare reported hours with targets. Ask about missing time if material. After four representative weeks, use a rolling four-week average and demonstrated progress to revise the range for each next milestone. Preserve a range when evidence is thin. For C#, compare similar independent tasks. For German, check recall, comprehension of unfamiliar speech and spontaneous replies. Keep passive listening separate. Record the date, evidence, revised estimate and next check when the forecast changes.
 
 ### How to resume and adapt
 
