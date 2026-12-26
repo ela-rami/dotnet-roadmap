@@ -22,7 +22,7 @@ Planning update, 2026-12-24. C# and German are the main tracks. English writing 
 | --- | --- | --- | --- |
 | C# | Professional experience, current course not started | Open the Dometrain course above. Watch the first lesson and try the first available coding task independently. | Explain what the code does and change one input or value. If the lesson is introductory, report the title and first takeaway. |
 | German | Starting from zero | Start VHS A1 lesson 1. Use Coffee Break German episode 1 for listening. | Greet someone, introduce yourself and ask their name without reading. |
-| English | Self-reported upper B2 to C1. One informal reply reviewed. Overall level unverified. | Revise the closing thought in one sentence using “think of”. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
+| English | Self-reported upper B2 to C1. One reply and one translation reviewed. Overall level unverified. | Rewrite the first sentence to make a complete interruption unambiguous. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
 ### Weekly targets and actual pace
 
@@ -76,6 +76,7 @@ Keep only anonymous summaries. Record the exercise, takeaway, reflection, eviden
 | Data | Lingua e attività | Evidenza | Punto da ripassare | Prossimo esercizio |
 | --- | --- | --- | --- | --- |
 | 2026-12-25 | EN-02 informal reply and clarification | Clear conversational tone. First draft exceeded the word limit. | Think of vs. think about, sentence boundaries | Rewrite the closing thought in one sentence, then try a B2 translation. |
+| 2026-12-27 | EN-03 technical translation | Correctly reused “think of” in a new context. Clear action sequence. | Scope of “all the data” vs. “data” | Clarify complete loss of data transmission in one sentence. |
 
 ## Diagnosi storica (non conta come progress)
 Test ottobre/novembre: SELECT/JOIN/GROUP BY buoni; ragionamento algoritmico buono; lacune su overflow/checked, prefix/postfix, & vs &&, boxing/equality, riferimenti passati per valore, out/TryParse, collezioni oltre array/List, string immutability, OOP/interfacce/polimorfismo, LINQ, async/await, DI, EF Core/N+1, Git merge/rebase, HTTP/status. Verificare di nuovo, senza assumere che tutto sia ancora uguale.
