@@ -16,12 +16,12 @@ Aprire Dometrain, iniziare i primi esercizi introduttivi di C# (Hello World, sin
 
 ## Adaptive roadmap
 
-Planning update, 2026-12-24. C# and German are the main tracks. English writing runs alongside them. No new lesson or proficiency level has been verified.
+Planning update, 2026-12-24. C# and German are the main tracks. English writing runs alongside them. German beginner practice reported; no language proficiency level has been verified.
 
 | Track | Current evidence | Next action | Check |
 | --- | --- | --- | --- |
 | C# | Professional experience, current course not started | Open the Dometrain course above. Watch the first lesson and try the first available coding task independently. | Explain what the code does and change one input or value. If the lesson is introductory, report the title and first takeaway. |
-| German | Starting from zero | Start VHS A1 lesson 1. Use Coffee Break German episode 1 for listening. | Greet someone, introduce yourself and ask their name without reading. |
+| German | First Duolingo beginner lessons reported (27/12): basic food and drink vocabulary and simple connectors; independent recall not checked. | Start VHS A1 lesson 1. Use Coffee Break German episode 1 for listening; Duolingo is optional supplementary practice. | Greet someone, introduce yourself and ask their name without reading. |
 | English | Self-reported upper B2 to C1. One reply and one translation reviewed. Overall level unverified. | Rewrite the first sentence to make a complete interruption unambiguous. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
 ### Weekly targets and actual pace
@@ -38,6 +38,7 @@ Accept plain-language updates. Record approximate minutes once per activity, inc
 
 | Date | Track and task | Focused minutes | Background listening minutes | Independent result or sticking point |
 | --- | --- | --- | --- | --- |
+| 2026-12-27 (reported) | German — first Duolingo beginner lessons | — | — | Reports learning basic food/drink vocabulary and connectors; time and independent recall not checked. |
 
 At the first check-in after two weeks, compare reported hours with targets. Ask about missing time if material. After four representative weeks, use a rolling four-week average and demonstrated progress to revise the range for each next milestone. Preserve a range when evidence is thin. For C#, compare similar independent tasks. For German, check recall, comprehension of unfamiliar speech and spontaneous replies. Keep passive listening separate. Record the date, evidence, revised estimate and next check when the forecast changes.
 
@@ -77,6 +78,7 @@ Keep only anonymous summaries. Record the exercise, takeaway, reflection, eviden
 | --- | --- | --- | --- | --- |
 | 2026-12-25 | EN-02 informal reply and clarification | Clear conversational tone. First draft exceeded the word limit. | Think of vs. think about, sentence boundaries | Rewrite the closing thought in one sentence, then try a B2 translation. |
 | 2026-12-27 | EN-03 technical translation | Correctly reused “think of” in a new context. Clear action sequence. | Scope of “all the data” vs. “data” | Clarify complete loss of data transmission in one sentence. |
+| 2026-12-27 | DE-01: first Duolingo beginner lessons (reported) | Reports learning coffee, tea, milk, sugar, biscuits, water, and simple connectors (or/and/with). | Recall and pronunciation not independently checked. | Start VHS A1 lesson 1; practise greetings and introductions. |
 
 ## Diagnosi storica (non conta come progress)
 Test ottobre/novembre: SELECT/JOIN/GROUP BY buoni; ragionamento algoritmico buono; lacune su overflow/checked, prefix/postfix, & vs &&, boxing/equality, riferimenti passati per valore, out/TryParse, collezioni oltre array/List, string immutability, OOP/interfacce/polimorfismo, LINQ, async/await, DI, EF Core/N+1, Git merge/rebase, HTTP/status. Verificare di nuovo, senza assumere che tutto sia ancora uguale.
