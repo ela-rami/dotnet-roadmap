@@ -38,7 +38,7 @@ Accept plain-language updates. Record approximate minutes once per activity, inc
 
 | Date | Track and task | Focused minutes | Background listening minutes | Independent result or sticking point |
 | --- | --- | --- | --- | --- |
-| 2026-12-27 (reported) | German — first Duolingo beginner lessons | — | — | Reports learning basic food/drink vocabulary and connectors; time and independent recall not checked. |
+| 2026-12-27 (reported) | German — first Duolingo beginner lessons | — | — | Reports learning basic food/drink vocabulary, connectors, bitte and danke. Found the initial practice easy, noticed similarities to English; time and independent recall not checked. |
 
 At the first check-in after two weeks, compare reported hours with targets. Ask about missing time if material. After four representative weeks, use a rolling four-week average and demonstrated progress to revise the range for each next milestone. Preserve a range when evidence is thin. For C#, compare similar independent tasks. For German, check recall, comprehension of unfamiliar speech and spontaneous replies. Keep passive listening separate. Record the date, evidence, revised estimate and next check when the forecast changes.
 
@@ -78,7 +78,7 @@ Keep only anonymous summaries. Record the exercise, takeaway, reflection, eviden
 | --- | --- | --- | --- | --- |
 | 2026-12-25 | EN-02 informal reply and clarification | Clear conversational tone. First draft exceeded the word limit. | Think of vs. think about, sentence boundaries | Rewrite the closing thought in one sentence, then try a B2 translation. |
 | 2026-12-27 | EN-03 technical translation | Correctly reused “think of” in a new context. Clear action sequence. | Scope of “all the data” vs. “data” | Clarify complete loss of data transmission in one sentence. |
-| 2026-12-27 | DE-01: first Duolingo beginner lessons (reported) | Reports learning coffee, tea, milk, sugar, biscuits, water, and simple connectors (or/and/with). | Recall and pronunciation not independently checked. | Start VHS A1 lesson 1; practise greetings and introductions. |
+| 2026-12-27 | DE-01: first Duolingo beginner lessons (reported) | Reports learning coffee, tea, milk, sugar, biscuits, water, and simple connectors (or/and/with), plus please/thank you (bitte/danke). Reports the initial lessons felt easy, with some words similar to English. | Recall and pronunciation not independently checked. | Start VHS A1 lesson 1; practise greetings and introductions. |
 
 ## Diagnosi storica (non conta come progress)
 Test ottobre/novembre: SELECT/JOIN/GROUP BY buoni; ragionamento algoritmico buono; lacune su overflow/checked, prefix/postfix, & vs &&, boxing/equality, riferimenti passati per valore, out/TryParse, collezioni oltre array/List, string immutability, OOP/interfacce/polimorfismo, LINQ, async/await, DI, EF Core/N+1, Git merge/rebase, HTTP/status. Verificare di nuovo, senza assumere che tutto sia ancora uguale.
