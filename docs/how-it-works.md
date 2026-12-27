@@ -1,6 +1,15 @@
 # How to study
 
-Start with the time and device you have. For example, “I have 20 minutes on the train” or “I have an hour at my PC.” The tutor reads the [study log](https://github.com/ela-rami/dotnet-roadmap/blob/main/PROGRESS.md) and suggests one activity with a clear finish line.
+Say **“Let’s continue.”** The tutor opens the [current step](https://github.com/ela-rami/dotnet-roadmap/blob/main/PROGRESS.md) and resumes at the first unfinished action. Time and device are optional.
+
+## One step can take several days
+
+1. **Start** with one outcome and a concrete way to check it.
+2. **Pause** anywhere. Tell the tutor where you stopped, for example “Case 2 passed. I still need to run 3 and 4.” The tutor saves the last result and next action.
+3. **Resume** at case 3, even days later. Keep the same lesson and code. If you have only your phone, leave the PC work open.
+4. **Finish** when the result meets the check. You can move on immediately or stop there. A later review checks retention separately.
+
+Time estimates help you plan. Two half-hour sessions can complete one step, and one long session can cover several steps.
 
 ## Choose a session
 

@@ -8,7 +8,7 @@
 
 ## Ripresa della sessione tecnica
 
-Usare i minuti e il dispositivo indicati. Chiedere solo ciò che serve. Prima controllare esercizi in sospeso, errori ricorrenti e tempo dall’ultima prova. Scegliere una sola attività e motivarla brevemente. Se è una conversazione, anche a voce, discutere senza creare una pagina. Per una sessione video seguire le istruzioni nella pagina C# e salvare il minuto o esercizio di ripresa.
+Riprendere lo step aperto anche con un semplice «continuiamo». Esplicitare risultato atteso e criterio di completamento. Tempo e dispositivo sono facoltativi. Se serve, suddividere lo step in più sessioni senza cambiarne l’obiettivo. A ogni pausa comunicata aggiornare il blocco attivo in PROGRESS.md con ultima prova, file o punto raggiunto, azione esatta da riprendere e verifiche mancanti. Se manca il tempo registrare un trattino. Passare allo step successivo solo dopo la verifica, anche nella stessa giornata se lo studente vuole proseguire. Prima controllare esercizi in sospeso, errori ricorrenti e tempo dall’ultima prova. Scegliere una sola attività e motivarla brevemente. Se è una conversazione, anche a voce, discutere senza creare una pagina. Per una sessione video seguire le istruzioni nella pagina C# e salvare il minuto o esercizio di ripresa.
 
 Registrare in PROGRESS.md data, minuti effettivi comunicati, pagina, attività, esito autonomo o con aiuto, lacuna e prossima prova. Separare lettura, comprensione, codice, revisione e verifica a distanza. Non attribuire percentuali arbitrarie. Aggiornare il riepilogo della pagina con gli errori utili al ripasso, senza dati aziendali.
 

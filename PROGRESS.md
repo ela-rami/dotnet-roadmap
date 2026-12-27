@@ -15,6 +15,16 @@ Nota organizzativa del 17/12/2026: ogni aggiornamento sostanziale o checkpoint d
 ## Prossimo passo esatto per C#
 [Lezione 1 — Which build is running?](docs/csharp-fundamentals/first-build.md). Chiedere di prevedere l'output prima di leggere la spiegazione. Da telefono o a voce fermarsi alla spiegazione se serve. Al PC riprendere dalla prima prova mancante. Teoria, comprensione, codice, revisione e richiamo sono tutti da fare. Dopo la prova scegliere il prossimo argomento secondo gli esiti, senza prepararlo in anticipo.
 
+### Step attivo C# 01 · Da iniziare
+
+- Risultato atteso — distinguere ciò che cambia alla compilazione da ciò che cambia all’avvio.
+- Ultima evidenza — nessuna. Non è stato registrato tempo di studio.
+- Ripresa — prevedere i tre messaggi di “Predict first” senza aprire la risposta.
+- Da verificare — previsione, laboratorio in Program.cs (casi 1–4), spiegazione in inglese del caso 2 e revisione.
+- Chiusura — riprodurre i quattro risultati e spiegare autonomamente perché il caso 2 produce quella combinazione. Programmare il richiamo separatamente.
+
+Aggiornare questo blocco a ogni pausa riferita. Conservare lo stesso step tra giorni diversi e indicare il primo caso o passaggio ancora aperto. Durata facoltativa.
+
 ### Alternativa video su richiesta
 Aprire Dometrain, iniziare i primi esercizi introduttivi di C# (Hello World, sintassi e tipi quando disponibili). Usare Microsoft solo per spiegazioni aggiuntive, senza duplicare i corsi. Risolvere gli esercizi autonomamente, poi comunicare al tutor l'ultimo esercizio completato, codice ed eventuali dubbi. Il tutor verifica e decide il prossimo blocco. Altri riferimenti nella pagina C#.
 

@@ -1,6 +1,8 @@
 # Lesson 1 · Which build is running?
 
-**Phone · 5–10 minutes** for the prediction and explanation. **PC · 15–25 minutes** for the experiment. Stop after either part and resume here.
+**Phone · 5–10 minutes** for the prediction and explanation. **PC · 15–25 minutes** for the experiment. These are estimates. Pause at any point and tell the tutor the last case you tried and its result.
+
+**Step 1 is complete** when you can reproduce all four lab results and explain independently why case 2 combines an old label with a new machine ID.
 
 A machine monitor still prints an old status after you edit the source. Before changing the machine connection, can you tell which program actually ran?
 

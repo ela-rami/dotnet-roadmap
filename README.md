@@ -15,7 +15,7 @@ Sito degli appunti: https://ela-rami.github.io/dotnet-roadmap/
 
 ## Metodo del 27 dicembre 2026
 
-[Enciclopedia personale](docs/how-it-works.md) in inglese, aggiornata una lezione alla volta. Per riprendere basta indicare tempo e dispositivo, ad esempio «Ho 25 minuti, sono in treno». Video e corsi restano consultabili.
+[Enciclopedia personale](docs/how-it-works.md) in inglese, aggiornata una lezione alla volta. Basta dire «Riprendiamo». Ogni step può occupare più giorni. Tempo e dispositivo sono facoltativi. Video e corsi restano consultabili.
 
 ## Reset storico 2026-12-15
 Si riparte da zero nel nuovo ciclo, non nelle competenze reali. Allora si partiva dai corsi esistenti. Nessun corso del nuovo ciclo completato.
