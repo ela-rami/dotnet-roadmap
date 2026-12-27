@@ -2,9 +2,9 @@
 
 My study notes, exercises and progress towards a full-stack .NET developer profile with backend specialization and strong database, cloud and DevOps skills.
 
-**Current focus (2026-12-15): C# and programming foundations — not started.**
+**Current focus (2026-12-27): C# and programming foundations — not started.**
 
-[Start here: current C# focus](csharp-fundamentals/index.md)
+[Start lesson 1 · Which build is running?](csharp-fundamentals/first-build.md) · [C# checklist and videos](csharp-fundamentals/index.md)
 
 [Study method](how-it-works.md) · [Coverage reference](course-map.md) · [Detailed progress on GitHub](https://github.com/ela-rami/dotnet-roadmap/blob/main/PROGRESS.md)
 
@@ -18,4 +18,4 @@ My study notes, exercises and progress towards a full-stack .NET developer profi
 
 Backend first: each checkpoint should improve employability independently. Do not dilute the initial backend focus with a parallel frontend curriculum; apply to suitable jobs as skills are verified. The order can change when there is concrete market evidence.
 
-Only the first focus is scheduled now. Courses and exams are chosen as each checkpoint approaches. Previous material is preserved as reference, not counted as current progress.
+Each session builds on the last independent attempt. Courses and exams are chosen as each checkpoint approaches. Previous material is preserved as reference, not counted as current progress.

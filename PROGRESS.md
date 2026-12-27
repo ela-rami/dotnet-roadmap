@@ -7,12 +7,16 @@ Nota organizzativa del 17/12/2026: ogni aggiornamento sostanziale o checkpoint d
 ## Stato
 - Obiettivo finale: Full-Stack .NET Developer, specializzazione backend, forti basi database, cloud e DevOps.
 - Focus attuale: **C# e fondamenta di programmazione**. NON INIZIATO.
-- Corso principale: [Dometrain — Hands-On C# for Beginners](https://dometrain.com/course/hands-on-csharp-for-beginners/).
+- Percorso principale dal 27/12/2026 — [lezioni personali](docs/how-it-works.md), una per volta.
+- Corso facoltativo: [Dometrain — Hands-On C# for Beginners](https://dometrain.com/course/hands-on-csharp-for-beginners/).
 - Supporto video: [Microsoft — C# for Beginners](https://learn.microsoft.com/en-us/shows/csharp-101/).
 - Checklist e appunti: [C# Foundations](docs/csharp-fundamentals/index.md).
 
 ## Prossimo passo esatto per C#
-Aprire Dometrain, iniziare i primi esercizi introduttivi di C# (Hello World, sintassi e tipi quando disponibili). Usare Microsoft solo per spiegazioni aggiuntive, senza duplicare i corsi. Risolvere gli esercizi autonomamente, poi comunicare al tutor l'ultimo esercizio completato, codice ed eventuali dubbi. Il tutor verifica e decide il prossimo blocco. Nessun altro corso tecnico o esame da iniziare ora.
+[Lezione 1 — Which build is running?](docs/csharp-fundamentals/first-build.md). Chiedere di prevedere l'output prima di leggere la spiegazione. Da telefono o a voce fermarsi alla spiegazione se serve. Al PC riprendere dalla prima prova mancante. Teoria, comprensione, codice, revisione e richiamo sono tutti da fare. Dopo la prova scegliere il prossimo argomento secondo gli esiti, senza prepararlo in anticipo.
+
+### Alternativa video su richiesta
+Aprire Dometrain, iniziare i primi esercizi introduttivi di C# (Hello World, sintassi e tipi quando disponibili). Usare Microsoft solo per spiegazioni aggiuntive, senza duplicare i corsi. Risolvere gli esercizi autonomamente, poi comunicare al tutor l'ultimo esercizio completato, codice ed eventuali dubbi. Il tutor verifica e decide il prossimo blocco. Altri riferimenti nella pagina C#.
 
 ## Adaptive roadmap
 
@@ -20,7 +24,7 @@ Planning update, 2026-12-24. C# and German are the main tracks. English writing 
 
 | Track | Current evidence | Next action | Check |
 | --- | --- | --- | --- |
-| C# | Professional experience, current course not started | Open the Dometrain course above. Watch the first lesson and try the first available coding task independently. | Explain what the code does and change one input or value. If the lesson is introductory, report the title and first takeaway. |
+| C# | Professional experience, no new assessment | Lesson 1. Predict a run after editing the source. | Explain the observed output and reproduce it independently. |
 | German | First Duolingo beginner lessons reported (27/12): basic food and drink vocabulary and simple connectors; independent recall not checked. | Start VHS A1 lesson 1. Use Coffee Break German episode 1 for listening; Duolingo is optional supplementary practice. | Greet someone, introduce yourself and ask their name without reading. |
 | English | Self-reported upper B2 to C1. One reply and one translation reviewed. Overall level unverified. | Rewrite the first sentence to make a complete interruption unambiguous. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
@@ -88,3 +92,4 @@ Test ottobre/novembre: SELECT/JOIN/GROUP BY buoni; ragionamento algoritmico buon
 | Data | Attività | Evidenza | Prossimo passo |
 | --- | --- | --- | --- |
 | 2026-12-15 | Reset e definizione obiettivo | Nessuno studio completato | Iniziare Dometrain |
+| 2026-12-27 | Metodo adattivo e lezione 1 pronta | Solo organizzazione, nessun minuto di studio | Prevedere quale build parte |
