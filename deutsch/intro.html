@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hallo! · Tedesco A1 · 01</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#f6f5f0;--card:white;--ink:#172e32;--muted:#516368;--accent:#006854;--wash:#e1f3eb;--line:#d5dfda;--hit:#ffdb88}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#102022;--card:#182d30;--ink:#f3f5f2;--muted:#bfd2ce;--accent:#83e5c7;--wash:#22453e;--line:#385352}}
+body{margin:0 auto;padding:1.2rem 1rem 5rem;max-width:760px;background:var(--paper);color:var(--ink);font:1.03rem/1.53 system-ui,sans-serif}
+nav,.row{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+nav{justify-content:space-between;margin-bottom:2rem}a,summary{color:var(--accent);font-weight:650;text-underline-offset:3px}
+h1{font-size:clamp(2.65rem,9vw,4.4rem);line-height:1;letter-spacing:-.05em;margin:.55rem 0}h2{font-size:1.34rem;line-height:1.25;letter-spacing:-.025em;margin:.3rem 0 .75rem}
+small,.hint{display:block;color:var(--muted);font-size:.92rem}b.tag{color:var(--accent);letter-spacing:.11em;font-size:.79rem}
+article{border:1px solid var(--line);border-radius:1.15rem;background:var(--card);padding:clamp(1rem,4vw,1.8rem);margin:1rem 0}
+button,select,input{font:inherit;max-width:100%;border:1px solid var(--line);border-radius:.7rem;min-height:46px;padding:.55rem .85rem;color:var(--ink);background:var(--card)}
+button,summary,select{cursor:pointer}button{font-weight:600}button.primary,button[aria-pressed=true]{background:var(--accent);color:var(--card);border-color:var(--accent)}
+button:disabled{opacity:.55;cursor:default}button:hover:not(:disabled){box-shadow:0 0 0 2px var(--accent)}
+select,input[type=text]{width:100%;margin:.4rem 0 .7rem}label{display:block;margin:.7rem 0}
+input[type=checkbox]{min-height:0;width:1.25rem;height:1.25rem;vertical-align:middle;accent-color:var(--accent)}
+details{margin:1rem 0}summary{padding:.35rem 0}
+.phrase{display:flex;flex-direction:column;align-items:start;text-align:left;width:100%;margin:.5rem 0}
+.phrase[aria-pressed=true] small{color:inherit}.note,output:not(:empty){display:block;background:var(--wash);padding:.85rem 1rem;border-radius:.75rem;margin:.75rem 0;overflow-wrap:anywhere}
+audio{max-width:100%;width:100%;margin:.5rem 0}progress{width:100%;height:.65rem;accent-color:var(--accent)}
+#target{font-size:1.45rem;font-weight:650;margin:.7rem 0}
+#bar{position:sticky;top:0;background:var(--paper);padding:.55rem 0;z-index:2;border-bottom:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><a href="./">← Percorso A1</a><b class="tag">DE · 01 / A1</b></nav>
+<header><b class="tag">IL PRIMO INCONTRO</b><h1 lang="de">Hallo!</h1>
+<p>Sei a un corso a Vienna. Saluta la persona accanto a te, presentati e chiedile come si chiama.</p></header>
+<div id="bar"><small id="status"></small><progress max="4" value="0" aria-label="Attività segnate"></progress></div>
+<noscript>Per riprodurre le frasi e verificare gli esercizi abilita JavaScript.</noscript>
+<article id="listen">
+<b class="tag">01 · ASCOLTA</b><h2>Chi ti sta parlando?</h2>
+<p>Ascolta senza leggere il testo. Prova a cogliere il nome e la città di provenienza.</p>
+<div class="row"><button class="primary" data-sound="intro">▶ Ascolta</button><button data-sound="intro" data-slow>Più lento</button><button id="silence">Stop</button></div>
+<output id="soundInfo" aria-live="polite"></output>
+<details><summary>Voce tedesca</summary><select id="voice" aria-label="Voce di riferimento"></select><small id="voiceNote">La voce di Lea è sintetica. Puoi scegliere anche una voce del dispositivo. Se manca il tedesco, installa una voce tedesca nelle impostazioni vocali e riapri la pagina. Alcune voci richiedono internet.</small></details>
+<form id="listenForm">
+<label>Come si chiama?<select id="person" required><option value="">Scegli un nome</option><option>Anna</option><option>Lea</option><option>Lisa</option></select></label>
+<label>Da dove viene?<select id="place" required><option value="">Scegli una città</option><option>Wien</option><option>Graz</option><option>Berlin</option></select></label>
+<button>Verifica ascolto</button></form>
+<output id="feedback" aria-live="polite"></output>
+<details><summary>Mostra trascrizione e traduzione</summary>
+<p lang="de">Hallo! Ich heiße Lea. Ich komme aus Graz. Und du? Wie heißt du?</p>
+<p>Ciao! Mi chiamo Lea. Vengo da Graz. E tu? Come ti chiami?</p></details>
+<label><input type="checkbox" data-done> Ho riconosciuto nome e città senza leggere</label>
+</article>
+<article id="phrases">
+<b class="tag">02 · COSTRUISCI</b><h2>Ora tocca a te</h2>
+<p>Tocca una frase per ascoltarla e selezionarla per la registrazione nella sezione 03. Sostituisci il nome e la provenienza con i tuoi.</p>
+<div id="choices"></div>
+<a href="#speak">Vai alla registrazione ↓</a><p class="note"><strong lang="de">Ich heiße</strong> significa “mi chiamo”. Nella domanda <strong lang="de">Wie heißt du?</strong> cambia la forma del verbo e il soggetto viene dopo il verbo. <strong lang="de">Du</strong> è il “tu” informale.</p>
+<form id="writeForm"><label for="write">Senza guardare sopra, scrivi «Come ti chiami?» dando del tu.</label>
+<input id="write" type="text" lang="de" autocomplete="off" spellcheck="false" required maxlength="90"><button>Controlla frase</button></form><output id="written" aria-live="polite"></output>
+<label><input type="checkbox" data-done> Ho ricostruito la domanda da solo</label>
+</article>
+<article id="speak">
+<b class="tag">03 · PRONUNCIA</b><h2>Ascolta, ripeti, confronta</h2>
+<div id="target" lang="de"></div>
+<div class="row"><button data-sound="target">▶ Modello</button><button data-sound="target" data-slow>Più lento</button></div>
+<p id="tip"></p>
+<p class="hint">La registrazione resta nella memoria della pagina. Viene eliminata quando la sostituisci, cambi frase o chiudi la pagina. Si ferma dopo 12 secondi.</p>
+<div class="row"><button class="primary" id="record">Registra</button><button id="stop" disabled>Termina</button><button id="clear" disabled>Elimina</button></div>
+<output id="mic" aria-live="polite"></output><audio controls hidden id="take"></audio>
+<details><summary>Prova facoltativa di riconoscimento</summary>
+<p>È un secondo tentativo, separato dalla registrazione. Il browser potrebbe inviare la voce al proprio servizio online. Usa solo frasi di esempio. Una trascrizione corretta è un indizio di comprensibilità, non una misura dei singoli suoni.</p>
+<button id="recognize">Attiva microfono e trascrivi</button><output id="heard" aria-live="polite"></output></details>
+<p>Per esercitare i singoli suoni con feedback mirato, usa il <a href="https://aussprachetraining.goethe.de/" target="_blank" rel="noopener">trainer gratuito del Goethe-Institut</a> (registrazione richiesta).</p>
+<label><input type="checkbox" data-done> Ho ripetuto e confrontato almeno due frasi</label>
+</article>
+<article id="talk">
+<b class="tag">04 · CONVERSA</b><h2>Un incontro senza copione</h2>
+<p>Nascondi gli esempi scorrendo qui. Ascolta, rispondi a voce con nome e provenienza, poi chiedi il nome dell’altra persona.</p>
+<button data-sound="test" class="primary">▶ Inizia la prova</button><output id="testInfo" aria-live="polite"></output>
+<p>Per fare un dialogo, apri la modalità vocale di ChatGPT e usa questa traccia.</p>
+<p id="prompt" class="note">Facciamo lo step DE-A1-01. Siamo a Vienna e ci conosciamo ora. Parla in tedesco A1, una battuta breve alla volta. Aspetta la mia risposta. Fammi salutare, dire nome e provenienza e chiederti il nome. Cambia l’ordine delle domande. Se mi blocco, dammi un indizio in italiano. Alla fine correggi un errore alla volta e fammi riprovare. Distingui sempre la comprensione della frase dalla verifica della pronuncia.</p>
+<button id="copy">Copia traccia</button><output id="copied" aria-live="polite"></output>
+<label><input type="checkbox" data-done> Ho sostenuto lo scambio senza leggere</label>
+</article>
+<footer><strong>Riprendi quando vuoi</strong><p id="storage">Le spunte restano su questo browser. Per continuare in chat o su un altro dispositivo, comunica l’ultimo risultato e il punto da riprendere. La verifica finale si fa insieme.</p>
+<button id="resume">Copia punto di ripresa</button><output id="report" aria-live="polite"></output>
+<a href="./">Torna al percorso di tedesco</a></footer>
+<script src="intro.js"></script>
+</body></html>
