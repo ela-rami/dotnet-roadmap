@@ -78,3 +78,4 @@ nav:
       - csharp-fundamentals/index.md
       - "Lesson 1 · Which build is running?": csharp-fundamentals/first-build.md
       - "Historical reference — How a C# program runs": csharp-fundamentals/01-how-a-csharp-program-runs.md
+  - "Deutsch · A1": deutsch/index.md

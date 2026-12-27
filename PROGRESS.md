@@ -35,7 +35,7 @@ Planning update, 2026-12-24. C# and German are the main tracks. English writing 
 | Track | Current evidence | Next action | Check |
 | --- | --- | --- | --- |
 | C# | Professional experience, no new assessment | Lesson 1. Predict a run after editing the source. | Explain the observed output and reproduce it independently. |
-| German | First Duolingo beginner lessons reported (27/12): basic food and drink vocabulary and simple connectors; independent recall not checked. | Start VHS A1 lesson 1. Use Coffee Break German episode 1 for listening; Duolingo is optional supplementary practice. | Greet someone, introduce yourself and ask their name without reading. |
+| German | First Duolingo beginner lessons reported (27/12): basic food and drink vocabulary and simple connectors; independent recall not checked. | Resume DE-A1-01 below. Start with the short audio without text. | Greet someone, introduce yourself and ask their name without reading. |
 | English | Self-reported upper B2 to C1. One reply and one translation reviewed. Overall level unverified. | Rewrite the first sentence to make a complete interruption unambiguous. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
 ### Weekly targets and actual pace
@@ -64,7 +64,14 @@ After each attempt, move ahead if the skill transfers to a new example. If it on
 
 ### Tedesco da zero al B1
 
-Seguire in ordine i corsi VHS a casa. Iniziare con [Coffee Break German, stagione 1](https://coffeebreaklanguages.com/tag/cbg-season-1/) come supporto audio. Ripetere gli episodi prima di avanzare. Il podcast e VHS hanno sequenze diverse.
+**DE-A1-01 · [Hallo!](https://ela-rami.github.io/dotnet-roadmap/deutsch/intro.html) — pronto, da iniziare.** [Metodo e risorse](docs/deutsch/index.md). Il 27/12/2026 è cambiato il metodo. Nessuna nuova attività di studio registrata.
+
+- Ultima evidenza — prime lezioni Duolingo riferite nel registro, richiamo autonomo ancora da verificare.
+- Ripresa — ascoltare il primo audio senza trascrizione e riferire nome e città. Poi ricostruire la domanda scritta, ripetere e confrontare due frasi, fare uno scambio a voce.
+- Verifica — salutare, presentarsi, dire da dove si viene e chiedere il nome senza leggere, anche cambiando ordine. Annotare separatamente comprensione, lettura, scrittura, interazione e dubbi di pronuncia.
+- Alla pausa aggiornare questo blocco. Riprendere dal primo punto aperto senza richiedere una durata. Scegliere lo step successivo solo dopo la prova. Le spunte sul dispositivo non si sincronizzano da sole.
+
+VHS resta disponibile anche in ordine dalla prima lezione come supporto opzionale. Iniziare con [Coffee Break German, stagione 1](https://coffeebreaklanguages.com/tag/cbg-season-1/) come supporto audio. Ripetere gli episodi prima di avanzare. Il podcast e VHS hanno sequenze diverse.
 
 | Tappa | Pratica | Prova di passaggio proposta |
 | --- | --- | --- |
@@ -72,7 +79,7 @@ Seguire in ordine i corsi VHS a casa. Iniziare con [Coffee Break German, stagion
 | [A2](https://a2.vhs-lernportal.de/) | Raccontare il passato, chiedere chiarimenti, descrivere attività e problemi | Spostare un appuntamento al telefono, spiegare il motivo e confermare per iscritto |
 | [B1](https://b1.vhs-lernportal.de/) | Ascoltare dialoghi, motivare scelte e spiegare imprevisti | Gestire cinque minuti di conversazione su un guasto simulato, capire le domande e riassumere in una mail azioni e tempi |
 
-Ogni settimana scegliere cinque espressioni dalla lezione VHS e usarle in un dialogo nuovo. Verificare anche la comprensione di un audio mai sentito. Queste prove orientano il ripasso e non certificano un livello. Dopo B1 rivalutare il percorso verso il B2 lavorativo.
+Quando utile scegliere alcune espressioni già incontrate e usarle in un dialogo nuovo. Verificare anche la comprensione di un audio mai sentito. Queste prove orientano il ripasso e non certificano un livello. Dopo B1 rivalutare il percorso verso il B2 lavorativo.
 
 ### English writing from B2 toward C1
 

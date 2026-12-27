@@ -3,6 +3,7 @@
 Registro di studio, appunti, esercizi e checkpoint. Obiettivo: **Full-Stack .NET Developer con specializzazione backend e forti competenze in Database Engineering, Cloud e DevOps**.
 
 ## Start here
+- [Tedesco A1](https://ela-rami.github.io/dotnet-roadmap/deutsch/) — lezioni, ascolto e dialoghi.
 - [PROGRESS.md](PROGRESS.md) — stato e prossimo passo esatto.
 - [AGENTS.md](AGENTS.md) — istruzioni per ogni tutor AI.
 - [CONTEXT.md](CONTEXT.md) — background e obiettivo.

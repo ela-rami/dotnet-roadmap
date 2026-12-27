@@ -6,6 +6,12 @@ My study notes, exercises and progress towards a full-stack .NET developer profi
 
 [Start lesson 1 · Which build is running?](csharp-fundamentals/first-build.md) · [C# checklist and videos](csharp-fundamentals/index.md)
 
+### Tedesco per Vienna
+
+[Percorso A1](deutsch/index.md) · [Lezione interattiva 01 — Hallo!](deutsch/intro.html)
+
+### Development
+
 [Study method](how-it-works.md) · [Coverage reference](course-map.md) · [Detailed progress on GitHub](https://github.com/ela-rami/dotnet-roadmap/blob/main/PROGRESS.md)
 
 ## Direction (not a fixed course plan)

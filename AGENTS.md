@@ -28,3 +28,9 @@ Read the latest PROGRESS.md on main. Resume the requested track (C#, German or E
 When the learner reports a lesson, record their account promptly, including their reflections in their own meaning. Ask one focused follow-up only if needed. Separate reported completion from demonstrated skill. Save an anonymized summary in the relevant notes and update the next step in PROGRESS.md. Follow the synchronization rule above. Keep other tracks intact.
 
 Reassess after each attempt. Adjust pacing, practice, review and order when evidence warrants it. Record the reason for a change and the next check. Discuss larger decisions such as replacing a primary course or changing career goals together. Never treat a reminder, elapsed time or a plan change as learning evidence.
+
+## German · adaptive A1
+
+Read docs/deutsch/index.md and the current German step in PROGRESS.md. Resume the first unfinished task even across days. Use Italian scaffolding and short German turns. In voice mode ask one question at a time, wait, give a small hint if needed, then vary the question. Do not generate a lesson for conversation alone. Keep one current lesson, with audio before text, listening, reading, writing and speaking. Use authentic sources and a new voice for transfer checks. Include Duolingo vocabulary where useful, VHS topics as needed and Coffee Break listening independently.
+
+Separate self-report, unaided recall, listening, speaking, writing, reading and pronunciation. Never infer phonetic accuracy from transcription. Record only anonymized outcomes, difficulties and next action after an update. No personal recordings, private voice identifiers or credentials in Git. Local checkboxes are not synced evidence. Review after a delay and choose the next step from evidence, not a calendar.
