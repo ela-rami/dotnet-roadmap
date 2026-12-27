@@ -35,7 +35,7 @@ Planning update, 2026-12-24. C# and German are the main tracks. English writing 
 | Track | Current evidence | Next action | Check |
 | --- | --- | --- | --- |
 | C# | Professional experience, no new assessment | Lesson 1. Predict a run after editing the source. | Explain the observed output and reproduce it independently. |
-| German | First Duolingo beginner lessons reported (27/12): basic food and drink vocabulary and simple connectors; independent recall not checked. | Resume DE-A1-01 below. Start with the short audio without text. | Greet someone, introduce yourself and ask their name without reading. |
+| German | Duolingo day 1 · 17 words or chunks and 5 city names encountered. | Continue Duolingo. Revisit “Freut mich!” in a first meeting. | Choose the reply, then try it unaided later. |
 | English | Self-reported upper B2 to C1. One reply and one translation reviewed. Overall level unverified. | Rewrite the first sentence to make a complete interruption unambiguous. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
 ### Weekly targets and actual pace
@@ -52,7 +52,7 @@ Accept plain-language updates. Record approximate minutes once per activity, inc
 
 | Date | Track and task | Focused minutes | Background listening minutes | Independent result or sticking point |
 | --- | --- | --- | --- | --- |
-| 2026-12-27 (reported) | German — first Duolingo beginner lessons | — | — | Reports learning basic food/drink vocabulary, connectors, bitte and danke. Found the initial practice easy, noticed similarities to English; time and independent recall not checked. |
+| 2026-12-27 (reported) | German — Duolingo day 1 | — | — | 22 entries including 5 cities. Initial practice felt easy, with similarities to English. Time and independent recall unknown. |
 
 At the first check-in after two weeks, compare reported hours with targets. Ask about missing time if material. After four representative weeks, use a rolling four-week average and demonstrated progress to revise the range for each next milestone. Preserve a range when evidence is thin. For C#, compare similar independent tasks. For German, check recall, comprehension of unfamiliar speech and spontaneous replies. Keep passive listening separate. Record the date, evidence, revised estimate and next check when the forecast changes.
 
@@ -64,10 +64,13 @@ After each attempt, move ahead if the skill transfers to a new example. If it on
 
 ### Tedesco da zero al B1
 
-**DE-A1-01 · [Hallo!](https://ela-rami.github.io/dotnet-roadmap/deutsch/intro.html) — pronto, da iniziare.** [Metodo e risorse](docs/deutsch/index.md). Il 27/12/2026 è cambiato il metodo. Nessuna nuova attività di studio registrata.
+**DE-A1-01 · Duolingo in corso, percorso principale verso A2.** [Hallo!](https://ela-rami.github.io/dotnet-roadmap/deutsch/intro.html) e [risorse](docs/deutsch/index.md) facoltativi.
 
-- Ultima evidenza — prime lezioni Duolingo riferite nel registro, richiamo autonomo ancora da verificare.
-- Ripresa — ascoltare il primo audio senza trascrizione e riferire nome e città. Poi ricostruire la domanda scritta, ripetere e confrontare due frasi, fare uno scambio a voce.
+- Ultima evidenza — 27/12/2026, primo giorno. Le schermate mostrano 22 voci. Richiamo e pronuncia da verificare.
+- Presentazioni (7) — Hallo, ich bin, ich komme aus, und du, freut mich, tschüss, danke.
+- Al bar e connettivi (10) — Kaffee, Tee, Milch, Zucker, Wasser, Kekse, mit, oder, und, bitte.
+- Città escluse dal conteggio principale (5) — Berlin, London, Toronto, Paris, Tokio.
+- Ripresa — continuare Duolingo. Al prossimo ripasso proporre un saluto e far scegliere la risposta tra “Freut mich!”, “Tschüss!” e “Mit Milch, bitte”. Riprovare più avanti senza opzioni. Per la scrittura passare dalle tessere alla parola mancante prima delle frasi intere.
 - Verifica — salutare, presentarsi, dire da dove si viene e chiedere il nome senza leggere, anche cambiando ordine. Annotare separatamente comprensione, lettura, scrittura, interazione e dubbi di pronuncia.
 - Alla pausa aggiornare questo blocco. Riprendere dal primo punto aperto senza richiedere una durata. Scegliere lo step successivo solo dopo la prova. Le spunte sul dispositivo non si sincronizzano da sole.
 
@@ -99,7 +102,7 @@ Keep only anonymous summaries. Record the exercise, takeaway, reflection, eviden
 | --- | --- | --- | --- | --- |
 | 2026-12-25 | EN-02 informal reply and clarification | Clear conversational tone. First draft exceeded the word limit. | Think of vs. think about, sentence boundaries | Rewrite the closing thought in one sentence, then try a B2 translation. |
 | 2026-12-27 | EN-03 technical translation | Correctly reused “think of” in a new context. Clear action sequence. | Scope of “all the data” vs. “data” | Clarify complete loss of data transmission in one sentence. |
-| 2026-12-27 | DE-01: first Duolingo beginner lessons (reported) | Reports learning coffee, tea, milk, sugar, biscuits, water, and simple connectors (or/and/with), plus please/thank you (bitte/danke). Reports the initial lessons felt easy, with some words similar to English. | Recall and pronunciation not independently checked. | Start VHS A1 lesson 1; practise greetings and introductions. |
+| 2026-12-27 | DE-01 · Duolingo day 1 (same session summary) | Within the first 24 hours, spelling feels close to pronunciation. Little free writing so far. Expects writing may be harder. | “Freut mich!” was the one reported recall difficulty. No independent assessment yet. | Continue Duolingo and review the greeting in context. |
 
 ## Diagnosi storica (non conta come progress)
 Test ottobre/novembre: SELECT/JOIN/GROUP BY buoni; ragionamento algoritmico buono; lacune su overflow/checked, prefix/postfix, & vs &&, boxing/equality, riferimenti passati per valore, out/TryParse, collezioni oltre array/List, string immutability, OOP/interfacce/polimorfismo, LINQ, async/await, DI, EF Core/N+1, Git merge/rebase, HTTP/status. Verificare di nuovo, senza assumere che tutto sia ancora uguale.
