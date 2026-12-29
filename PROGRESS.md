@@ -36,7 +36,7 @@ Planning update, 2026-12-24. C# and German are the main tracks. English writing 
 | --- | --- | --- | --- |
 | C# | Professional experience, no new assessment | Lesson 1. Predict a run after editing the source. | Explain the observed output and reproduce it independently. |
 | German | Duolingo day 1 · 17 words or chunks and 5 city names encountered. | Continue Duolingo. Revisit “Freut mich!” in a first meeting. | Choose the reply, then try it unaided later. |
-| English | Self-reported upper B2 to C1. One reply and one translation reviewed. Overall level unverified. | Rewrite the first sentence to make a complete interruption unambiguous. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
+| English | Self-reported upper B2 to C1. Two replies and one translation reviewed. Overall level unverified. | Add one sentence linking a possible cause to a diagnostic check. | Preserve meaning, use appropriate tone and revise one sentence after feedback. |
 
 ### Weekly targets and actual pace
 
@@ -102,6 +102,7 @@ Keep only anonymous summaries. Record the exercise, takeaway, reflection, eviden
 | --- | --- | --- | --- | --- |
 | 2026-12-25 | EN-02 informal reply and clarification | Clear conversational tone. First draft exceeded the word limit. | Think of vs. think about, sentence boundaries | Rewrite the closing thought in one sentence, then try a B2 translation. |
 | 2026-12-27 | EN-03 technical translation | Correctly reused “think of” in a new context. Clear action sequence. | Scope of “all the data” vs. “data” | Clarify complete loss of data transmission in one sentence. |
+| 2026-12-29 | EN-06 workplace reply | Clear update deadline without promising a fix. Below 40 words. | Include a plausible cause and how to test it. Capitalize I. | Add one sentence connecting the hypothesis to the check. |
 | 2026-12-27 | DE-01 · Duolingo day 1 (same session summary) | Within the first 24 hours, spelling feels close to pronunciation. Little free writing so far. Expects writing may be harder. | “Freut mich!” was the one reported recall difficulty. No independent assessment yet. | Continue Duolingo and review the greeting in context. |
 
 ## Diagnosi storica (non conta come progress)
